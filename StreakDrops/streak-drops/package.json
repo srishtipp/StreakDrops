@@ -1,0 +1,30 @@
+{
+  "name": "streak-drops-prototype",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Streak Drops: concept prototype for Swiggy Food for Thought 2.0. A web app driven by MCP tool calls (Swiggy Food stub + two new campus-drop tools).",
+  "type": "module",
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "build": "node scripts/build.mjs",
+    "start": "node server/index.js",
+    "dev": "node scripts/build.mjs && node server/index.js",
+    "test": "node --test scripts/test-core.mjs scripts/test-mcp.mjs",
+    "e2e": "node scripts/build.mjs && node scripts/e2e.cjs"
+  },
+  "license": "UNLICENSED",
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.32.3",
+    "express": "^5.3.0",
+    "htm": "^3.1.1",
+    "preact": "^10.29.8"
+  },
+  "devDependencies": {
+    "@fontsource-variable/bricolage-grotesque": "^5.3.2",
+    "@fontsource-variable/instrument-sans": "^5.3.1",
+    "@fontsource/jetbrains-mono": "^5.3.1",
+    "esbuild": "^0.28.2"
+  }
+}
